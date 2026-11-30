@@ -104,6 +104,6 @@ To see chirp/frame specifications, go to profiles/profile_2d.cfg and refer to th
 |---                 |---          |---       |
 |Filter warm-up      |110          |2.75s     |
 |FFT window filling  |512          |12.8s     |
-|**Total**           |**622**      |**17.8s** |
+|**Total**           |**622**      |**15.55s**|
 
 ***
